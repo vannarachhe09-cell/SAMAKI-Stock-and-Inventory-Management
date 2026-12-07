@@ -1,0 +1,9 @@
+item_id,item_name,category,section,equipment,unit,amount,unit_price,expiry_date,brand_name,suppiler,expiry_tracking,maximun_stock,minimum_stock,usage_stock,closing_stock,storage_condition,status
+INV_RE_BIO_001,ALAT (GPT) FS (IFCC mod.),Reagent,Biochemistry,DIASYS RESPONS 600C,Kit/4x200tests,5,$40.00,5/19/2027,DIASYS,Kuang Shien,,7,2,3,3,,Yes
+INV_RE_HEM_001,ACTIN FS ACTIVATED PTT,Reagent,Hematology,Sysmex CA-101,Btl/2ml,5,$10.50,5/20/2027,,Kuang Shien,,7,2,3,3,,Yes
+INV_RE_IMM_001,AFP,Reagent,Immunology,Hitachi Cobas e601,Kit/100tests,5,$160.00,5/21/2027,,VIETNAM,,7,2,3,3,,Yes
+INV_RE_SERO_001,ASO,Reagent,Serology,N/A,Kit/100tests,5,$40.00,5/22/2027,,Kuang Shien,,7,2,3,3,,Yes
+INV_CO_PHB_001,"Clot Activator Tube, 100t/tray",Consumable,Phlebotomy,N/A,Tray,5,$5.00,5/21/2027,BAMS,BMA,,7,2,3,3,,Yes
+INV_CO_GEN_001,Blue Tip,Consumable,General Laboratory,N/A,Kit,5,$11.00,5/22/2027,N/A,Smart Care,,7,2,3,3,,Yes
+INV_CO_MIC_001,Slide 7105,Consumable,Micrology,N/A,Kit,5,$11.00,5/23/2027,N/A,Smart Care,,7,2,3,3,,Yes
+INV_RE_EURO_001,Allergy Panel 52,Reagent,EURO,,Kit/14 Panel,5,$11.00,5/21/2027,,MMCA,,7,2,3,3,,Yes
